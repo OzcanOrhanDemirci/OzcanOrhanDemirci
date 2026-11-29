@@ -1,6 +1,6 @@
 <!-- Profile README of Özcan Orhan Demirci. Media and how to rebuild it: see UPDATING.md. -->
 
-<a href="#selected-work"><img src="media/hero/hero.webp" width="100%" alt="A lighthouse in fog on a lake at night, its beam turning: a loop rendered in my own GPU engine"></a>
+<a href="#selected-work"><img src="media/hero/hero.webp" width="100%" alt="A lighthouse in fog across the sea at night, dark firs around it, its beam turning: a loop rendered in my own GPU engine"></a>
 
 <p align="center"><sub>Rendered in my own GPU engine, <a href="https://github.com/OzcanOrhanDemirci/pc_graphics">pc_graphics</a>: C++20, CUDA and OptiX, no engine underneath.</sub></p>
 
