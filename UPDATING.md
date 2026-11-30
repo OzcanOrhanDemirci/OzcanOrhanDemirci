@@ -15,7 +15,7 @@ the profile shows. It is meant to change often, so every part has one place.
 | Mode_Code card's loop | the showreel's real Claude Code session in `C:/dev/video/public/showreel/modecode-chat/h` (English) and `h-tr` (Turkish): the prompt, Claude working, the belt blocking the force-push, Claude's answer; its `SOURCE.md` says how it is made. The card holds the block and the answer (`holds`) and opens on the block (`start`) | `python tools/cards.py modecode` |
 | stress_test card's frames | the shots in `tools/stress_frames.py` (rendered from the app's shaders on the GPU) | `python tools/stress_frames.py` then `python tools/cards.py stress` |
 | Mobil_App_Check_List card's stills | the stack pairs in `tools/checklist_frames.py` (shot from the PWA in Playwright) | `python tools/checklist_frames.py` then `python tools/cards.py checklist` |
-| Showreel (section 03) | the player is Özcan's upload (720p, under the free plan's 10 MB, in closed issue #1, which must not be deleted); the moving poster above it is cut from the finals in `C:/dev/video/out/showreel/` by `media/showreel/recipe.json` | `python tools/reel.py` |
+| Showreel (section 03) | the player is Özcan's upload (720p, under the free plan's 10 MB, in closed issue #1, which must not be deleted); the moving poster above it is cut from the horizontal finals in `C:/dev/video/out/showreel3/film/` (`final_{en,tr}_h.mp4`) by `media/showreel/recipe.json` | `python tools/reel.py` |
 
 Each language section shows an app in that language where the app speaks both (Özcan,
 11-22). A card's `"media_tr"` names the Turkish sources and builds `media/cards/<id>-tr.webp`,

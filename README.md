@@ -97,11 +97,11 @@ A pre-launch quality checklist for mobile apps: 55 items that adapt to 6 framewo
 <!-- showreel:en: the player is GitHub's (Özcan's upload in issue #1); the moving poster plays where the player does not. The poster has no link: GitHub turns a link to an uploaded video into a second player. -->
 ## <picture><source media="(prefers-color-scheme: dark)" srcset="media/headings/n03-dark.png"><img src="media/headings/n03-light.png" height="22" alt=""></picture> Showreel
 
-<img src="media/showreel/poster-en.webp" width="100%" alt="Moments from my showreel: a mirror labyrinth in pc_graphics, a reactor core from stress_test, the Kontrol Merkezi hall, Mode_Code blocking a force-push, four apps on phones, ChefOl">
+<img src="media/showreel/poster-en.webp" width="100%" alt="Moments from my showreel: ingredients picked in ChefOl, Mode_Code blocking a force-push, the Kontrol Merkezi hall, the black hole from stress_test, and my year on GitHub, 7,407 contributions">
 
-<sub>My projects in motion, one scene each, 58 seconds:</sub>
+<sub>A year of my work, told on my GitHub calendar, 58 seconds:</sub>
 
-https://github.com/user-attachments/assets/0ce88b66-0643-4119-8bc6-eab16637494a
+https://github.com/user-attachments/assets/866a03bb-4f8b-4f17-a67c-384e1dc38081
 
 ## <picture><source media="(prefers-color-scheme: dark)" srcset="media/headings/n04-dark.png"><img src="media/headings/n04-light.png" height="22" alt=""></picture> How I work
 
@@ -227,11 +227,11 @@ Mobil uygulamalar için yayın öncesi kalite kontrol listesi: 6 çatıya ve 9 a
 <!-- showreel:tr -->
 ## <picture><source media="(prefers-color-scheme: dark)" srcset="media/headings/n03-dark.png"><img src="media/headings/n03-light.png" height="22" alt=""></picture> Tanıtım videosu
 
-<img src="media/showreel/poster-tr.webp" width="100%" alt="Tanıtım videomdan anlar: pc_graphics'te bir ayna labirenti, stress_test'ten bir reaktör çekirdeği, Kontrol Merkezi'nin salonu, bir force-push'u durduran Mode_Code, telefonlarda dört uygulama, ChefOl">
+<img src="media/showreel/poster-tr.webp" width="100%" alt="Tanıtım videomdan anlar: ChefOl'da seçilen malzemeler, bir force-push'u durduran Mode_Code, Kontrol Merkezi'nin salonu, stress_test'ten kara delik ve GitHub'daki yılım, 7.407 katkı">
 
-<sub>Projelerim hareket halinde, her birine bir sahne, 58 saniye:</sub>
+<sub>Bir yıllık işlerim, GitHub takvimimin üzerinde, 58 saniye:</sub>
 
-https://github.com/user-attachments/assets/f74a3c58-1121-40fb-9f15-bb65469424dc
+https://github.com/user-attachments/assets/b8fe7199-b5b3-493e-a462-c12bb80001eb
 
 ## <picture><source media="(prefers-color-scheme: dark)" srcset="media/headings/n04-dark.png"><img src="media/headings/n04-light.png" height="22" alt=""></picture> Nasıl çalışırım
 

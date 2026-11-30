@@ -1,24 +1,28 @@
 {
   "videos": {
-    "en": "C:/dev/video/out/showreel/showreel-yatay-r1.mp4",
-    "tr": "C:/dev/video/out/showreel/showreel-yatay-tr-r1.mp4"
+    "en": "C:/dev/video/out/showreel3/film/final_en_h.mp4",
+    "tr": "C:/dev/video/out/showreel3/film/final_tr_h.mp4"
   },
   "segments": [
     [
-      7.3,
-      9.5
+      13.0,
+      15.4
     ],
     [
-      14.5,
-      16.7
+      22.0,
+      24.4
     ],
     [
-      19.3,
-      21.5
+      26.0,
+      28.4
     ],
     [
-      40.9,
-      43.3
+      36.0,
+      38.4
+    ],
+    [
+      45.0,
+      47.6
     ]
   ],
   "fps": 10,
